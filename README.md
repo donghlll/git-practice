@@ -28,3 +28,11 @@
   | `git stash` | 暂存未完成的修改 |
   | `git push` | 推送到远程 |
   | `git pull` | 拉取远程更新 |
+## 配置文件说明
+
+  | 文件 | 格式 | 用途 |
+  |------|------|------|
+  | `config.json` | JSON | 网站配置（数据交换用） |
+  | `config.yml` | YAML | 网站配置（人可读版本） |
+  | `config.toml` | TOML | 网站配置（带注释版本） |
+  | `progress.csv` | CSV | 学习进度表格 |
